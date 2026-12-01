@@ -1,0 +1,17 @@
+{
+  "title": "virtualbox",
+  "description": "Panghuli Studio fork · VirtualBox/virtualbox",
+  "navigation": {
+    "Overview": "#overview",
+    "Issues": "https://github.com/panghuli-studio/virtualbox/issues",
+    "Support": "#support"
+  },
+  "private": false,
+  "badges": [
+    {
+      "label": "Upstream",
+      "image": "https://img.shields.io/badge/upstream-VirtualBox%2Fvirtualbox-8b5cf6?style=flat-square",
+      "url": "https://github.com/VirtualBox/virtualbox"
+    }
+  ]
+}
